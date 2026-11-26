@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Smart Building IoT Dashboard
 
 A lightweight **Node.js + Express + Handlebars (`.hbs`)** web application matching the Figma dashboard draft, built with plug-and-play slots for importing graphs and stats from **Grafana**.
@@ -63,3 +64,6 @@ Every chart and KPI card in `views/dashboard.hbs` checks `config/grafana.js`.
 
 ### Alternative: Keep Custom Figma KPI Cards with Live Data
 If you prefer keeping the custom-styled KPI cards instead of Grafana iframes, leave the `GRAFANA_KPI_*` variables empty and update `data/mockStats.js` (or `routes/index.js` & `routes/api.js`) to pull live values from your database or Context Broker.
+=======
+# smart-building-iot
+>>>>>>> 964c8eefee8338747463466e898c45367fd5fb3e
