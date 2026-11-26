@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{pageTitle}} | Smart Building</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    {{> navbar}}
+
+    <div class="workspace-grid">
+      <main class="main-panel">
+        {{{body}}}
+      </main>
+
+      {{> agentPanel}}
+    </div>
+  </div>
+
+  <!-- Chart.js (only used for fallback demo charts when Grafana URLs are empty) -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.6/dist/chart.umd.min.js"></script>
+  <script src="/js/agent.js"></script>
+  <script src="/js/charts.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<header class="top-navbar">
+  <nav class="nav-tabs" aria-label="Primary Navigation">
+    <a href="/" class="nav-tab {{#if (eq activeTab 'dashboard')}}is-active{{/if}}">
+      Dashboard
+    </a>
+    <a href="/digital-twin" class="nav-tab {{#if (eq activeTab 'digital-twin')}}is-active{{/if}}">
+      Digital Twin
+    </a>
+    {{!-- <a href="/cctv" class="nav-tab {{#if (eq activeTab 'cctv')}}is-active{{/if}}">
+      CCTV
+    </a> --}}
+    <a href="/alerts" class="nav-tab {{#if (eq activeTab 'alerts')}}is-active{{/if}}">
+      <span>Alerts</span>
+      {{#if unreadAlertsCount}}
+        <span class="alert-badge">{{unreadAlertsCount}}</span>
+      {{/if}}
+    </a>
+  </nav>
+
+  <div class="user-profile">
+    <div class="user-avatar" aria-hidden="true">{{user.initials}}</div>
+    <span class="user-name">{{user.name}}</span>
+    <button class="icon-menu-btn" type="button" aria-label="User menu" title="Profile options">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+        <circle cx="12" cy="5" r="2" />
+        <circle cx="12" cy="12" r="2" />
+        <circle cx="12" cy="19" r="2" />
+      </svg>
+    </button>
+  </div>
+</header>
